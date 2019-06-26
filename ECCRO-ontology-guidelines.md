@@ -3,3 +3,13 @@
 2. This implies that properties be stated as if they were being used in a sentence complete with spaces between words (e.g., "A is 'funded by' B" NOT 'A fundingSource B")
 3. To mitigate the problem that different ontologies use different naming conventions, where specification of an ECCRO term is necessary, an OBO foundry-style term will be created, with appropriate synonyms if needed.  Otherwise, the entity or property from included ontologies will be used as is.
 
+# Ontology Reuse
+
+1. If a term is available with a reasonable definition in any of the W3C or OBO Foundry ontologies use it!
+2. If multiple terms are available, here is the order for which term to use:
+   1. DCAT
+   2. schema.org
+   3. An OBO Foundry term
+   4. Another W3C term
+3. Use SKOS narrower/broader relationships to relate W3C, OBO Foundry and ECRRO terms as seems useful for harmonizing these ontologies.
+
