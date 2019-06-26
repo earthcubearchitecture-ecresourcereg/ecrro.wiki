@@ -1,0 +1,5 @@
+# Naming conventions
+1. Obey [OBO Foundry naming conventions](http://www.obofoundry.org/principles/fp-012-naming-conventions.html) for both entities and properties.
+2. This implies that properties be stated as if they were being used in a sentence complete with spaces between words (e.g., "A is 'funded by' B" NOT 'A fundingSource B")
+3. To mitigate the problem that different ontologies use different naming conventions, where specification of an ECCRO term is necessary, an OBO foundry-style term will be created, with appropriate synonyms if needed.  Otherwise, the entity or property from included ontologies will be used as is.
+
