@@ -8,9 +8,9 @@
 1. If a term is available with a reasonable definition in any of the W3C or OBO Foundry ontologies use it!
    1. Remember that data properties are used for literal values (strings, numbers, etc.) while object properties relate one instance to another.
 2. If multiple terms of the proper type (entity, data property, object property) are available, here is the order for which term to use:
-   1. DCAT
-   2. schema.org
+   1. schema.org
+   2. DCAT
    3. An OBO Foundry term
    4. Another W3C term
-3. Use SKOS narrower/broader relationships to relate W3C, OBO Foundry and ECRRO terms as seems useful for harmonizing these ontologies.
+3. Use SKOS narrower/broader/etc. relationships to relate W3C, OBO Foundry and ECRRO terms as seems useful for harmonizing these ontologies.
 
